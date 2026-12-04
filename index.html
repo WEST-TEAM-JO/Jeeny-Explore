@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeeny Explore — Explore. Experience. Enjoy.</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><div id="splash" role="status"><img src="images/logo-transparent.png" alt="Jeeny Explore"><span>Jeeny Explore</span></div>
+<div class="app"><aside id="side"><div class="brand"><img class="brand-logo" src="images/logo-transparent.png" alt="Jeeny Explore"><span>Jeeny Explore</span><button id="col" title="Collapse">⇆</button></div><nav id="nav"></nav></aside>
+<div class="wrap"><header><span class="chip" id="usr"></span><button class="ic" onclick="setLang()">EN/ع</button><button class="ic" onclick="setDark()">◐</button><button class="ic" onclick="bell()"><span data-lucide="bell"></span></button><div id="pop" class="card" hidden></div></header><main id="main"></main></div></div>
+<div id="md" hidden></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="config.js"></script><script src="catalog.js"></script><script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script><script src="live-data.js"></script>
+<script>
+window.JEENY_DATA_READY.then(function () {
+    const script = document.createElement("script");
+    script.src = "script.js";
+    document.body.appendChild(script);
+});
+</script></body></html>
